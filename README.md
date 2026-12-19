@@ -20,13 +20,8 @@ I work across the whole stack, from the interface people use to the APIs, integr
 | Project | What it does |
 | --- | --- |
 | **Pay with Solana** | Checkout prototype that explores how a Solana payment can fit into an online shop’s order flow. It combines two areas I’ve worked in: e-commerce and payment integrations. |
-| **Travel chat prototype** | A mobile project around real-time chat for travellers in city and country groups. The project uses **Expo and React Native** on mobile and **Fastify, PostgreSQL and WebSockets** on the backend, with shared TypeScript types. |
 | **Telegram → Discord bridge** | A **Node.js and GramJS** service running on a VPS. It reads incoming alerts, reformats them as Discord embeds, and routes them into different channels based on the content and timeframe. |
-| **TraderCan** | A locally running trading dashboard I’ve been developing. I’ve also explored hosting it on my server so I can reach it from multiple devices. |
-| **Bybit market data monitor** | A **Python** project that consumes exchange market data, processes candles and trades, and sends Telegram alerts when it detects spikes in price or volume. |
-| **XAU/USD paper-trading simulator** | A gold-market simulation project with virtual positions, performance tracking and Discord updates. The simulation uses a demo balance. |
 | **EmreLauncher** | A **Windows desktop launcher prototype** with saved launch settings, logs and a packaged update flow. I worked on bringing the interface, launcher runtime and installer together in one build. |
-| **Unter Druck** | An original first-person game project in early development with **Godot 4**. I laid out the game design and project structure for an opening section centred on player interaction and inventory. |
 | **Nova Protocol** | An early-stage research project on the design of a digital payments protocol. |
 | **Hanglinie** | I built a 3D city economy game with delivery jobs, career progression and player-run businesses. It uses **Godot 4, GDScript and ENet**. Linux and Windows development builds are packaged, and four-player co-op has been tested on Linux. |
 | **KüchenKompass** | I built a meal planner with pantry tracking, shared grocery lists that can be checked off offline and receipt scanning. It uses **Expo, React Native, TypeScript, Fastify, SQLite and Tesseract.js**. The prototype runs locally, with testing on physical phones still pending. |
