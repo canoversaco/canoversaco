@@ -19,6 +19,7 @@ I work across the whole stack, from the interface people use to the APIs, integr
 | --- | --- |
 | **Pay with Solana** | Checkout prototype that explores how a Solana payment can fit into an online shop’s order flow. It combines two areas I’ve worked in: e-commerce and payment integrations. |
 | **Travel chat prototype** | A mobile project around real-time chat for travellers in city and country groups. The project uses **Expo and React Native** on mobile and **Fastify, PostgreSQL and WebSockets** on the backend, with shared TypeScript types. |
+| **Plug** | A React and Vite app I worked on and hosted on an Ubuntu VPS. I built an Express backend that linked app accounts to Telegram through Firestore and added an API for sending notifications. |
 | **Telegram → Discord bridge** | A **Node.js and GramJS** service running on a VPS. It reads incoming alerts, reformats them as Discord embeds, and routes them into different channels based on the content and timeframe. |
 | **TraderCan** | A locally running trading dashboard I’ve been developing. I’ve also explored hosting it on my server so I can reach it from multiple devices. |
 | **Bybit market data monitor** | A **Python** project that consumes exchange market data, processes candles and trades, and sends Telegram alerts when it detects spikes in price or volume. |
