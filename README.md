@@ -1,32 +1,30 @@
-# Hey, I’m Can Emre
+<h1 align="center">Can Emre</h1>
+<p align="center"><strong>Full-stack developer · CEA IT-Services · Germany</strong></p>
+<p align="center">I build mobile apps, web products, automations and games.</p>
 
-I started programming in Lua when I was nine. Game servers were my first playground for code, and I kept building from there: plugins, bots, websites, online stores and eventually my own mobile app. Somewhere along the way, what started as a hobby became my work. Today I run **CEA IT-Services** in Germany.
+---
 
-I work across the whole stack, from the interface people use to the APIs, integrations and servers behind it. I use **React, JavaScript and Node.js** for web projects, **Python** for automation, and Linux servers to run the things I build. Working on my own projects means I get to take an idea through the whole process, from deciding how it should work to running it and seeing where it needs to improve.
+I started at nine writing **Lua** for game servers. Today I take projects from the first screen to deployment, using **React**, **JavaScript** and **Node.js** for web work, **Python** for automation and **Linux** to run what I build.
 
-## Selected projects
+## Selected work
 
-| Project | What I built or worked on |
-| --- | --- |
-| **Link Up** | A social app for iOS and Android that brings local discovery and meeting people into one place. I built it around a situation I know from travelling: you’ve got time in a new city and want to find something to do and someone to go with. The app is designed around discovering places, sharing experiences and connecting with people nearby. |
-| **YouTube automation** | A workflow for automating parts of video production and publishing on my own channel. I used it in day-to-day operations as the channel reached around **3.3 million views**. |
-| **APEX Rendering** | A **C++ and Vulkan** prototype for reusing rendering calculations. I compare cached results with a full recalculation, check that the outputs match and measure what each approach costs. I’ve also used a **GTX 1050 Ti** to capture frame times in games and see the variation an average FPS figure can hide. |
-| **Praven** | A Minecraft server project with a role-based world. I worked on the server setup and custom systems for player jobs, roles and land claims. I like how directly the plugin code shapes the way players interact with the world and each other. |
-| **Slam to the Core** | I built a Roblox game where players dive through a tower, take on guardians and compete on daily leaderboards. It uses **Luau, Roblox Studio, Rojo and Roblox DataStore**. Version 32 was published to Roblox in December 2026. |
-| **Agenten-Zentrale** | I built a self-hosted dashboard for managing Codex and Claude sessions across projects, assigning tasks and resuming paused work. It uses **Python, Bash and tmux** and runs as an internal tool for my development workflow. |
+| Project | What I built |
+| :--- | :--- |
+| **Link Up** | An **iOS and Android** social app for discovering places, sharing experiences and meeting people nearby. I built it for travellers who arrive in a new city and want to find something to do and someone to go with. |
+| **YouTube automation** | A workflow I built for video production and publishing. I used it in day-to-day operations as my channel reached around **3.3 million views**. |
+| **Slam to the Core** | A Roblox game where players dive through a tower, take on guardians and compete on daily leaderboards. Built with **Luau, Roblox Studio, Rojo and Roblox DataStore**. Version 32 was published to Roblox in December 2026. |
+| **APEX Rendering** | A **C++ and Vulkan** prototype that compares cached rendering calculations with full recalculations to check that the outputs match and measure what each approach costs. I also captured frame times on a **GTX 1050 Ti** to see how much they varied during play. |
 
 ## More projects
 
-| Project | What it does |
-| --- | --- |
-| **Pay with Solana** | Checkout prototype that explores how a Solana payment can fit into an online shop’s order flow. It combines two areas I’ve worked in: e-commerce and payment integrations. |
-| **Telegram → Discord bridge** | A **Node.js and GramJS** service running on a VPS. It reads incoming alerts, reformats them as Discord embeds, and routes them into different channels based on the content and timeframe. |
-| **EmreLauncher** | A **Windows desktop launcher prototype** with saved launch settings, logs and a packaged update flow. I worked on bringing the interface, launcher runtime and installer together in one build. |
+| Project | What I built or worked on |
+| :--- | :--- |
+| **Praven** | A role-based **Minecraft** server. I worked on the server setup and custom systems for player jobs, roles and land claims. |
+| **Pay with Solana** | A **checkout prototype** that connects Solana payments to an online shop’s order flow. |
+| **Telegram → Discord bridge** | A **Node.js and GramJS** service running on a VPS that turns Telegram alerts into Discord embeds and routes them by content and timeframe. |
+| **EmreLauncher** | A **Windows desktop launcher prototype** with saved launch settings, logs and packaged updates. I brought the interface, launcher runtime and installer together in one build. |
 | **Nova Protocol** | An early-stage research project on the design of a digital payments protocol. |
-| **Hanglinie** | I built a 3D city economy game with delivery jobs, career progression and player-run businesses. It uses **Godot 4, GDScript and ENet**. Linux and Windows development builds are packaged, and four-player co-op has been tested on Linux. |
-| **KüchenKompass** | I built a meal planner with pantry tracking, shared grocery lists that can be checked off offline and receipt scanning. It uses **Expo, React Native, TypeScript, Fastify, SQLite and Tesseract.js**. The prototype runs locally, with testing on physical phones still pending. |
-| **Facility services website** | I built a client website with dedicated service pages, local SEO and a contact form. It uses **JavaScript, Node.js, Express and Docker**. The site was deployed to production in October 2026. |
 
 ## Freelance work
 
-Through **CEA IT-Services**, I work on client projects and take on remote freelance work internationally. I can help build a web app or a shop, extend an existing backend, connect a payment provider or another API, or turn a repetitive task into a workflow that runs on a server.
+Through **CEA IT-Services**, I build web apps and online shops, extend existing backends, integrate payments and third-party APIs, and automate recurring work. I’m available for remote projects internationally.
