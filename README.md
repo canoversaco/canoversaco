@@ -12,6 +12,8 @@ I work across the whole stack, from the interface people use to the APIs, integr
 | **YouTube automation** | A workflow for automating parts of video production and publishing on my own channel. I used it in day-to-day operations as the channel reached around **3.3 million views**. |
 | **APEX Rendering** | A **C++ and Vulkan** prototype for reusing rendering calculations. I compare cached results with a full recalculation, check that the outputs match and measure what each approach costs. I’ve also used a **GTX 1050 Ti** to capture frame times in games and see the variation an average FPS figure can hide. |
 | **Praven** | A Minecraft server project with a role-based world. I worked on the server setup and custom systems for player jobs, roles and land claims. I like how directly the plugin code shapes the way players interact with the world and each other. |
+| **Slam to the Core** | I built a Roblox game where players dive through a tower, take on guardians and compete on daily leaderboards. It uses **Luau, Roblox Studio, Rojo and Roblox DataStore**. Version 32 was published to Roblox in December 2026. |
+| **Agenten-Zentrale** | I built a self-hosted dashboard for managing Codex and Claude sessions across projects, assigning tasks and resuming paused work. It uses **Python, Bash and tmux** and runs as an internal tool for my development workflow. |
 
 ## More projects
 
@@ -26,6 +28,9 @@ I work across the whole stack, from the interface people use to the APIs, integr
 | **EmreLauncher** | A **Windows desktop launcher prototype** with saved launch settings, logs and a packaged update flow. I worked on bringing the interface, launcher runtime and installer together in one build. |
 | **Unter Druck** | An original first-person game project in early development with **Godot 4**. I laid out the game design and project structure for an opening section centred on player interaction and inventory. |
 | **Nova Protocol** | An early-stage research project on the design of a digital payments protocol. |
+| **Hanglinie** | I built a 3D city economy game with delivery jobs, career progression and player-run businesses. It uses **Godot 4, GDScript and ENet**. Linux and Windows development builds are packaged, and four-player co-op has been tested on Linux. |
+| **KüchenKompass** | I built a meal planner with pantry tracking, shared grocery lists that can be checked off offline and receipt scanning. It uses **Expo, React Native, TypeScript, Fastify, SQLite and Tesseract.js**. The prototype runs locally, with testing on physical phones still pending. |
+| **Facility services website** | I built a client website with dedicated service pages, local SEO and a contact form. It uses **JavaScript, Node.js, Express and Docker**. The site was deployed to production in October 2026. |
 
 ## Freelance work
 
