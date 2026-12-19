@@ -6,27 +6,26 @@ I work across the whole stack, from the interface people use to the APIs, integr
 
 ## Selected projects
 
-### Link Up · Mobile app
-
-I built Link Up for iOS and Android around a situation I know from travelling: you’ve got time in a new city, but you don’t know what’s happening or who to go with. The app brings local discovery and social features together. You can discover places through what people share, post your own experiences, and meet people who are nearby. It’s designed for locals and travellers alike.
-
-### YouTube automation · Content workflow
-
-I built an automation workflow for my own YouTube channel to take some of the repetitive work out of producing and publishing videos. Running it on a live channel gave me a way to judge the workflow by what it actually let me publish over time. The channel reached around **3.3 million views** while I was using it.
-
-### APEX Rendering · Graphics experiments
-
-I use **C++ and Vulkan** to explore when a renderer can reuse a previous result instead of doing the same work again. The prototype compares a full recalculation against a version that caches reusable results. I check the outputs against each other and measure the cost of each approach. I’ve also used my **GTX 1050 Ti** to record frame times in games and see how long individual frames take, which an average FPS figure can hide.
-
-### Praven · Minecraft server development
-
-Praven grew out of the kind of work that got me into programming in the first place. It’s a Minecraft server project with a role-based world. I worked on the server setup and custom systems for player jobs, roles and land claims. The work connects plugin development with the rules players actually interact with, from what a job lets them do to who can build where.
+| Project | What I built or worked on |
+| --- | --- |
+| **Link Up** | A social app for iOS and Android that brings local discovery and meeting people into one place. I built it around a situation I know from travelling: you’ve got time in a new city and want to find something to do and someone to go with. The app is designed around discovering places, sharing experiences and connecting with people nearby. |
+| **YouTube automation** | A workflow for automating parts of video production and publishing on my own channel. I used it in day-to-day operations as the channel reached around **3.3 million views**. |
+| **APEX Rendering** | A **C++ and Vulkan** prototype for reusing rendering calculations. I compare cached results with a full recalculation, check that the outputs match and measure what each approach costs. I’ve also used a **GTX 1050 Ti** to capture frame times in games and see the variation an average FPS figure can hide. |
+| **Praven** | A Minecraft server project with a role-based world. I worked on the server setup and custom systems for player jobs, roles and land claims. I like how directly the plugin code shapes the way players interact with the world and each other. |
 
 ## More projects
 
-- **Pay with Solana** — a checkout prototype that explores how a Solana payment can fit into an online shop’s order flow.
-- **Nova Protocol** — early-stage research into the design of a digital payments protocol.
-- **Discord and data tools** — bots for routing and formatting alerts across channels, Python tools for analysing market data from APIs, and scripts to run workflows on a server.
+| Project | What it does |
+| --- | --- |
+| **Pay with Solana** | Checkout prototype that explores how a Solana payment can fit into an online shop’s order flow. It combines two areas I’ve worked in: e-commerce and payment integrations. |
+| **Travel chat prototype** | A mobile project around real-time chat for travellers in city and country groups. The project uses **Expo and React Native** on mobile and **Fastify, PostgreSQL and WebSockets** on the backend, with shared TypeScript types. |
+| **Telegram → Discord bridge** | A **Node.js and GramJS** service running on a VPS. It reads incoming alerts, reformats them as Discord embeds, and routes them into different channels based on the content and timeframe. |
+| **TraderCan** | A locally running trading dashboard I’ve been developing. I’ve also explored hosting it on my server so I can reach it from multiple devices. |
+| **Bybit market data monitor** | A **Python** project that consumes exchange market data, processes candles and trades, and sends Telegram alerts when it detects spikes in price or volume. |
+| **XAU/USD paper-trading simulator** | A gold-market simulation project with virtual positions, performance tracking and Discord updates. The simulation uses a demo balance. |
+| **EmreLauncher** | A **Windows desktop launcher prototype** with saved launch settings, logs and a packaged update flow. I worked on bringing the interface, launcher runtime and installer together in one build. |
+| **Unter Druck** | An original first-person game project in early development with **Godot 4**. I laid out the game design and project structure for an opening section centred on player interaction and inventory. |
+| **Nova Protocol** | An early-stage research project on the design of a digital payments protocol. |
 
 ## Freelance work
 
